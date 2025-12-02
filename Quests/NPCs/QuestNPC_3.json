@@ -1,0 +1,28 @@
+{
+  "ConfigVersion": 6,
+  "ID": 3,
+  "ClassName": "ExpansionQuestBoardLarge",
+  "Position": [
+    5251.37841796875,
+    273.9775695800781,
+    6172.3212890625
+  ],
+  "Orientation": [
+    -37.32984924316406,
+    0,
+    0
+  ],
+  "NPCName": "Quest Board",
+  "DefaultNPCText": "There is nothing to do here for you...",
+  "Waypoints": [],
+  "NPCEmoteID": 46,
+  "NPCEmoteIsStatic": 0,
+  "NPCLoadoutFile": "",
+  "NPCInteractionEmoteID": 1,
+  "NPCQuestCancelEmoteID": 60,
+  "NPCQuestStartEmoteID": 58,
+  "NPCQuestCompleteEmoteID": 39,
+  "NPCFaction": "InvincibleObservers",
+  "NPCType": 1,
+  "Active": 1
+}
